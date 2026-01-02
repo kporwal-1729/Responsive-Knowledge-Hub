@@ -1,0 +1,109 @@
+================================================================================
+                    GIT COMMANDS - Responsive Knowledge Hub
+================================================================================
+
+# Step 1: Initialize Git Repository
+git init
+
+# Step 2: Add all files and make initial commit
+git add .
+git commit -m "Initial commit: Project structure and base files
+
+- Set up project folder structure (css/, assets/images/)
+- Add CSS reset for cross-browser consistency
+- Create semantic HTML5 document with all page sections
+- Implement mobile-first responsive stylesheet
+- Add README documentation"
+
+--------------------------------------------------------------------------------
+
+# Alternative: If you prefer smaller, incremental commits, use these instead:
+
+# Commit 1: Project setup
+git add README.md css/reset.css
+git commit -m "chore: Initialize project with reset.css and README"
+
+# Commit 2: HTML structure
+git add index.html
+git commit -m "feat: Add semantic HTML5 structure with all page sections
+
+- Header with navigation and search form
+- Hero section with newsletter signup
+- Stats, Topics, Resources, Testimonials sections
+- FAQ accordion, About, Contact sections
+- Footer with social links"
+
+# Commit 3: CSS styling
+git add css/styles.css
+git commit -m "feat: Implement mobile-first responsive design
+
+- CSS custom properties for design tokens
+- CSS Grid layouts for page sections
+- Flexbox for component alignment
+- Fluid typography with clamp()
+- Form styling and validation states
+- Hover animations and transitions
+- Media queries for tablet and desktop"
+
+# Commit 4: Assets folder
+git add assets/
+git commit -m "chore: Add assets directory for images"
+
+--------------------------------------------------------------------------------
+
+# Step 3: Create GitHub repository and push
+
+# Option A: If creating a new repo on GitHub
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/responsive-knowledge-hub.git
+git push -u origin main
+
+# Option B: If repo already exists on GitHub
+git remote add origin https://github.com/YOUR_USERNAME/responsive-knowledge-hub.git
+git branch -M main
+git push -u origin main
+
+--------------------------------------------------------------------------------
+
+# Useful commands for future updates:
+
+# Check status
+git status
+
+# View commit history
+git log --oneline
+
+# Create a new branch for features
+git checkout -b feature/new-feature-name
+
+# Merge branch back to main
+git checkout main
+git merge feature/new-feature-name
+
+# Push updates
+git push origin main
+
+================================================================================
+                              COMMIT MESSAGE TIPS
+================================================================================
+
+Format: <type>: <description>
+
+Types:
+  feat:     New feature
+  fix:      Bug fix
+  docs:     Documentation changes
+  style:    CSS/formatting changes (no logic change)
+  refactor: Code restructuring
+  chore:    Maintenance tasks
+
+Examples:
+  feat: Add dark mode toggle
+  fix: Correct navigation alignment on mobile
+  docs: Update README with setup instructions
+  style: Improve button hover animations
+  refactor: Reorganize CSS custom properties
+  chore: Update .gitignore
+
+================================================================================
+

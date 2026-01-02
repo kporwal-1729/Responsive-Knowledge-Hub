@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Responsive Knowledge Hub - A comprehensive educational platform offering curated learning resources, tutorials, and guides across various technology topics.">
+  <meta name="keywords" content="learning, education, tutorials, web development, programming, technology">
+  <meta name="author" content="Knowledge Hub Team">
+  <title>Responsive Knowledge Hub | Learn. Grow. Succeed.</title>
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Skip Link for Accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="site-header">
+    <div class="header-container">
+      <!-- Logo / Site Title -->
+      <div class="logo">
+        <a href="index.html" aria-label="Knowledge Hub Home">
+          <span class="logo-icon" aria-hidden="true">📚</span>
+          <span class="logo-text">Knowledge<span class="logo-accent">Hub</span></span>
+        </a>
+      </div>
+
+      <!-- Search Form -->
+      <form class="search-form" action="#" method="get" role="search">
+        <label for="search-input" class="visually-hidden">Search resources</label>
+        <input 
+          type="search" 
+          id="search-input" 
+          name="q" 
+          placeholder="Search tutorials, guides..." 
+          class="search-input"
+          autocomplete="off"
+        >
+        <button type="submit" class="search-btn" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.35-4.35"></path>
+          </svg>
+        </button>
+      </form>
+
+      <!-- Primary Navigation -->
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#featured-topics" class="nav-link">Topics</a></li>
+          <li><a href="#resources" class="nav-link">Resources</a></li>
+          <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main id="main-content">
+    
+    <!-- ========== HERO SECTION ========== -->
+    <section id="hero" class="hero-section">
+      <div class="hero-container">
+        <div class="hero-content">
+          <span class="hero-badge">🎉 New courses added weekly</span>
+          <h1 class="hero-title">Unlock Your Learning Potential</h1>
+          <p class="hero-subtitle">
+            Discover curated educational resources, in-depth tutorials, and expert guides 
+            designed to accelerate your journey in technology and beyond.
+          </p>
+          
+          <!-- Newsletter Form in Hero -->
+          <form class="newsletter-form hero-newsletter" action="#" method="post">
+            <label for="hero-email" class="visually-hidden">Email address</label>
+            <input 
+              type="email" 
+              id="hero-email" 
+              name="email" 
+              placeholder="Enter your email" 
+              required
+              class="newsletter-input"
+            >
+            <button type="submit" class="btn btn-primary">Get Started Free</button>
+          </form>
+          <p class="hero-note">✓ No credit card required · ✓ 10,000+ learners</p>
+        </div>
+        <div class="hero-image">
+          <img 
+            src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&h=400&fit=crop" 
+            alt="Students collaborating on laptops in a modern workspace"
+            loading="eager"
+            width="600"
+            height="400"
+          >
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-shape hero-shape-1"></div>
+          <div class="hero-shape hero-shape-2"></div>
+          <div class="hero-shape hero-shape-3"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== STATS SECTION ========== -->
+    <section class="stats-section">
+      <div class="stats-container">
+        <div class="stat-item">
+          <span class="stat-number">50K+</span>
+          <span class="stat-label">Active Learners</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">200+</span>
+          <span class="stat-label">Expert Tutorials</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">15+</span>
+          <span class="stat-label">Learning Paths</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">4.9★</span>
+          <span class="stat-label">Average Rating</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FEATURED TOPICS SECTION ========== -->
+    <section id="featured-topics" class="topics-section">
+      <div class="section-container">
+        <header class="section-header">
+          <span class="section-badge">Learning Paths</span>
+          <h2 class="section-title">Featured Topics</h2>
+          <p class="section-description">
+            Explore our carefully curated collection of learning paths across various domains of technology.
+          </p>
+        </header>
+
+        <div class="topics-grid">
+          <!-- Topic Card 1 -->
+          <a href="#resources" class="topic-card topic-card-link">
+            <div class="card-image">
+              <img 
+                src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=400&h=200&fit=crop" 
+                alt="Code on a computer screen"
+                loading="lazy"
+                width="400"
+                height="200"
+              >
+            </div>
+            <div class="card-content">
+              <span class="card-category">Frontend</span>
+              <h3 class="card-title">Web Development Fundamentals</h3>
+              <p class="card-description">
+                Master HTML, CSS, and JavaScript basics. Build responsive websites from scratch with modern best practices.
+              </p>
+              <span class="card-link-text">Start Learning →</span>
+            </div>
+          </a>
+
+          <!-- Topic Card 2 -->
+          <a href="#resources" class="topic-card topic-card-link">
+            <div class="card-image">
+              <img 
+                src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=400&h=200&fit=crop" 
+                alt="React logo illustration"
+                loading="lazy"
+                width="400"
+                height="200"
+              >
+            </div>
+            <div class="card-content">
+              <span class="card-category">Frameworks</span>
+              <h3 class="card-title">Modern JavaScript Frameworks</h3>
+              <p class="card-description">
+                Deep dive into React, Vue, and Angular. Learn component-based architecture and state management.
+              </p>
+              <span class="card-link-text">Start Learning →</span>
+            </div>
+          </a>
+
+          <!-- Topic Card 3 -->
+          <a href="#resources" class="topic-card topic-card-link">
+            <div class="card-image">
+              <img 
+                src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=400&h=200&fit=crop" 
+                alt="Python programming code"
+                loading="lazy"
+                width="400"
+                height="200"
+              >
+            </div>
+            <div class="card-content">
+              <span class="card-category">Backend</span>
+              <h3 class="card-title">Python for Developers</h3>
+              <p class="card-description">
+                From basics to advanced concepts. Explore web frameworks, data science, and automation with Python.
+              </p>
+              <span class="card-link-text">Start Learning →</span>
+            </div>
+          </a>
+
+          <!-- Topic Card 4 -->
+          <a href="#resources" class="topic-card topic-card-link">
+            <div class="card-image">
+              <img 
+                src="https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=400&h=200&fit=crop" 
+                alt="Database server room"
+                loading="lazy"
+                width="400"
+                height="200"
+              >
+            </div>
+            <div class="card-content">
+              <span class="card-category">Database</span>
+              <h3 class="card-title">Database Design & SQL</h3>
+              <p class="card-description">
+                Learn relational database design, SQL queries, and modern NoSQL solutions for scalable applications.
+              </p>
+              <span class="card-link-text">Start Learning →</span>
+            </div>
+          </a>
+
+          <!-- Topic Card 5 -->
+          <a href="#resources" class="topic-card topic-card-link">
+            <div class="card-image">
+              <img 
+                src="https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=400&h=200&fit=crop" 
+                alt="Cloud computing infrastructure"
+                loading="lazy"
+                width="400"
+                height="200"
+              >
+            </div>
+            <div class="card-content">
+              <span class="card-category">DevOps</span>
+              <h3 class="card-title">Cloud & DevOps Essentials</h3>
+              <p class="card-description">
+                Master AWS, Docker, and CI/CD pipelines. Deploy and scale applications with confidence.
+              </p>
+              <span class="card-link-text">Start Learning →</span>
+            </div>
+          </a>
+
+          <!-- Topic Card 6 -->
+          <a href="#resources" class="topic-card topic-card-link">
+            <div class="card-image">
+              <img 
+                src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=400&h=200&fit=crop" 
+                alt="Cybersecurity lock concept"
+                loading="lazy"
+                width="400"
+                height="200"
+              >
+            </div>
+            <div class="card-content">
+              <span class="card-category">Security</span>
+              <h3 class="card-title">Cybersecurity Fundamentals</h3>
+              <p class="card-description">
+                Understand security principles, common vulnerabilities, and best practices to protect applications.
+              </p>
+              <span class="card-link-text">Start Learning →</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="section-cta">
+          <a href="#resources" class="btn btn-secondary">View All Topics</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== RESOURCES SECTION WITH SIDEBAR ========== -->
+    <section id="resources" class="resources-section">
+      <div class="section-container">
+        <header class="section-header">
+          <span class="section-badge">Latest Content</span>
+          <h2 class="section-title">Learning Resources</h2>
+          <p class="section-description">
+            Handpicked articles, tutorials, and guides to help you master new skills.
+          </p>
+        </header>
+
+        <div class="resources-layout">
+          <!-- Main Resources Content -->
+          <div class="resources-main">
+            <!-- Resource Article 1 -->
+            <article class="resource-card">
+              <div class="resource-image">
+                <img 
+                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=200&fit=crop" 
+                  alt="CSS Grid layout example"
+                  loading="lazy"
+                  width="300"
+                  height="200"
+                >
+              </div>
+              <div class="resource-content">
+                <div class="resource-meta">
+                  <span class="resource-type">Tutorial</span>
+                  <time datetime="2024-12-15">Dec 15, 2024</time>
+                  <span class="resource-reading-time">12 min read</span>
+                </div>
+                <h3 class="resource-title">
+                  <a href="#">Complete Guide to CSS Grid Layout</a>
+                </h3>
+                <p class="resource-excerpt">
+                  Learn how to create complex, responsive layouts with CSS Grid. This comprehensive guide covers 
+                  everything from basic concepts to advanced techniques.
+                </p>
+                <div class="resource-footer">
+                  <div class="resource-author">
+                    <img src="https://i.pravatar.cc/40?img=1" alt="Sarah Chen" class="author-avatar" width="40" height="40">
+                    <span class="author-name">Sarah Chen</span>
+                  </div>
+                  <div class="resource-tags">
+                    <span class="tag">CSS</span>
+                    <span class="tag">Layout</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Resource Article 2 -->
+            <article class="resource-card">
+              <div class="resource-image">
+                <img 
+                  src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=300&h=200&fit=crop" 
+                  alt="Accessibility icons and symbols"
+                  loading="lazy"
+                  width="300"
+                  height="200"
+                >
+              </div>
+              <div class="resource-content">
+                <div class="resource-meta">
+                  <span class="resource-type">Guide</span>
+                  <time datetime="2024-12-10">Dec 10, 2024</time>
+                  <span class="resource-reading-time">15 min read</span>
+                </div>
+                <h3 class="resource-title">
+                  <a href="#">Accessibility Best Practices for Web Developers</a>
+                </h3>
+                <p class="resource-excerpt">
+                  Make your websites usable by everyone. Learn about semantic HTML, ARIA labels, keyboard navigation, 
+                  and testing tools to ensure WCAG compliance.
+                </p>
+                <div class="resource-footer">
+                  <div class="resource-author">
+                    <img src="https://i.pravatar.cc/40?img=5" alt="Marcus Johnson" class="author-avatar" width="40" height="40">
+                    <span class="author-name">Marcus Johnson</span>
+                  </div>
+                  <div class="resource-tags">
+                    <span class="tag">A11y</span>
+                    <span class="tag">HTML</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Resource Article 3 -->
+            <article class="resource-card">
+              <div class="resource-image">
+                <img 
+                  src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=300&h=200&fit=crop" 
+                  alt="Flexbox layout diagram"
+                  loading="lazy"
+                  width="300"
+                  height="200"
+                >
+              </div>
+              <div class="resource-content">
+                <div class="resource-meta">
+                  <span class="resource-type">Article</span>
+                  <time datetime="2024-12-05">Dec 5, 2024</time>
+                  <span class="resource-reading-time">8 min read</span>
+                </div>
+                <h3 class="resource-title">
+                  <a href="#">Understanding Flexbox: A Visual Guide</a>
+                </h3>
+                <p class="resource-excerpt">
+                  Master CSS Flexbox with this visual, example-driven guide. Learn about flex containers, 
+                  flex items, alignment properties, and common layout patterns.
+                </p>
+                <div class="resource-footer">
+                  <div class="resource-author">
+                    <img src="https://i.pravatar.cc/40?img=8" alt="Emily Park" class="author-avatar" width="40" height="40">
+                    <span class="author-name">Emily Park</span>
+                  </div>
+                  <div class="resource-tags">
+                    <span class="tag">CSS</span>
+                    <span class="tag">Flexbox</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Resource Article 4 -->
+            <article class="resource-card">
+              <div class="resource-image">
+                <img 
+                  src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=300&h=200&fit=crop" 
+                  alt="Mobile devices showing responsive design"
+                  loading="lazy"
+                  width="300"
+                  height="200"
+                >
+              </div>
+              <div class="resource-content">
+                <div class="resource-meta">
+                  <span class="resource-type">Tutorial</span>
+                  <time datetime="2024-11-28">Nov 28, 2024</time>
+                  <span class="resource-reading-time">10 min read</span>
+                </div>
+                <h3 class="resource-title">
+                  <a href="#">Mobile-First Design: Strategy and Implementation</a>
+                </h3>
+                <p class="resource-excerpt">
+                  Discover why mobile-first design matters and how to implement it effectively. Learn about 
+                  progressive enhancement, breakpoints, and responsive typography.
+                </p>
+                <div class="resource-footer">
+                  <div class="resource-author">
+                    <img src="https://i.pravatar.cc/40?img=12" alt="Alex Rivera" class="author-avatar" width="40" height="40">
+                    <span class="author-name">Alex Rivera</span>
+                  </div>
+                  <div class="resource-tags">
+                    <span class="tag">Responsive</span>
+                    <span class="tag">Mobile</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Pagination -->
+            <nav class="pagination" aria-label="Resource pagination">
+              <a href="#" class="pagination-btn" aria-label="Previous page">← Previous</a>
+              <div class="pagination-numbers">
+                <a href="#" class="pagination-num active" aria-current="page">1</a>
+                <a href="#" class="pagination-num">2</a>
+                <a href="#" class="pagination-num">3</a>
+                <span class="pagination-ellipsis">...</span>
+                <a href="#" class="pagination-num">12</a>
+              </div>
+              <a href="#" class="pagination-btn">Next →</a>
+            </nav>
+          </div>
+
+          <!-- Sidebar -->
+          <aside class="resources-sidebar">
+            <!-- Newsletter Widget -->
+            <div class="sidebar-widget newsletter-widget">
+              <h3 class="widget-title">📬 Stay Updated</h3>
+              <p class="widget-description">Get the latest tutorials delivered to your inbox weekly.</p>
+              <form class="sidebar-newsletter-form" action="#" method="post">
+                <label for="sidebar-email" class="visually-hidden">Email address</label>
+                <input 
+                  type="email" 
+                  id="sidebar-email" 
+                  name="email" 
+                  placeholder="you@example.com" 
+                  required
+                  class="newsletter-input"
+                >
+                <button type="submit" class="btn btn-primary btn-full">Subscribe</button>
+              </form>
+              <p class="newsletter-note">No spam. Unsubscribe anytime.</p>
+            </div>
+
+            <!-- Categories Widget -->
+            <div class="sidebar-widget">
+              <h3 class="widget-title">Categories</h3>
+              <ul class="category-list">
+                <li><a href="#" class="category-link"><span class="category-icon">🌐</span> Frontend Development <span class="count">24</span></a></li>
+                <li><a href="#" class="category-link"><span class="category-icon">⚙️</span> Backend Development <span class="count">18</span></a></li>
+                <li><a href="#" class="category-link"><span class="category-icon">☁️</span> DevOps & Cloud <span class="count">12</span></a></li>
+                <li><a href="#" class="category-link"><span class="category-icon">🗄️</span> Database & SQL <span class="count">9</span></a></li>
+                <li><a href="#" class="category-link"><span class="category-icon">🎨</span> UI/UX Design <span class="count">15</span></a></li>
+                <li><a href="#" class="category-link"><span class="category-icon">🔒</span> Security <span class="count">7</span></a></li>
+              </ul>
+            </div>
+
+            <!-- Popular Tags Widget -->
+            <div class="sidebar-widget">
+              <h3 class="widget-title">Popular Tags</h3>
+              <div class="tag-cloud">
+                <a href="#" class="tag-link">JavaScript</a>
+                <a href="#" class="tag-link">CSS</a>
+                <a href="#" class="tag-link">React</a>
+                <a href="#" class="tag-link">Python</a>
+                <a href="#" class="tag-link">Node.js</a>
+                <a href="#" class="tag-link">Git</a>
+                <a href="#" class="tag-link">API</a>
+                <a href="#" class="tag-link">Testing</a>
+                <a href="#" class="tag-link">Docker</a>
+                <a href="#" class="tag-link">AWS</a>
+                <a href="#" class="tag-link">TypeScript</a>
+                <a href="#" class="tag-link">GraphQL</a>
+              </div>
+            </div>
+
+            <!-- Quick Links Widget -->
+            <div class="sidebar-widget">
+              <h3 class="widget-title">Quick Links</h3>
+              <ul class="quick-links">
+                <li><a href="#">📖 Getting Started Guide</a></li>
+                <li><a href="#">🗺️ Learning Roadmaps</a></li>
+                <li><a href="#">🎁 Free Resources</a></li>
+                <li><a href="#">💬 Community Forum</a></li>
+                <li><a href="#">📧 Newsletter Archive</a></li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS SECTION ========== -->
+    <section id="testimonials" class="testimonials-section">
+      <div class="section-container">
+        <header class="section-header">
+          <span class="section-badge">Success Stories</span>
+          <h2 class="section-title">What Learners Say</h2>
+          <p class="section-description">
+            Join thousands of developers who have transformed their careers with Knowledge Hub.
+          </p>
+        </header>
+
+        <div class="testimonials-grid">
+          <!-- Testimonial 1 -->
+          <article class="testimonial-card">
+            <div class="testimonial-rating" aria-label="5 star rating">★★★★★</div>
+            <blockquote class="testimonial-quote">
+              "Knowledge Hub completely changed how I approach learning. The structured paths and hands-on tutorials helped me land my first developer job within 6 months!"
+            </blockquote>
+            <footer class="testimonial-author">
+              <img src="https://i.pravatar.cc/60?img=32" alt="Jennifer Walsh" class="testimonial-avatar" width="60" height="60">
+              <div class="testimonial-info">
+                <cite class="testimonial-name">Jennifer Walsh</cite>
+                <span class="testimonial-role">Frontend Developer @ Stripe</span>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Testimonial 2 -->
+          <article class="testimonial-card">
+            <div class="testimonial-rating" aria-label="5 star rating">★★★★★</div>
+            <blockquote class="testimonial-quote">
+              "The Python learning path was exactly what I needed. Clear explanations, practical projects, and a supportive community. Highly recommend for anyone getting into backend development."
+            </blockquote>
+            <footer class="testimonial-author">
+              <img src="https://i.pravatar.cc/60?img=15" alt="David Kim" class="testimonial-avatar" width="60" height="60">
+              <div class="testimonial-info">
+                <cite class="testimonial-name">David Kim</cite>
+                <span class="testimonial-role">Software Engineer @ Google</span>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Testimonial 3 -->
+          <article class="testimonial-card">
+            <div class="testimonial-rating" aria-label="5 star rating">★★★★★</div>
+            <blockquote class="testimonial-quote">
+              "As a self-taught developer, finding quality resources was always a challenge. Knowledge Hub curates the best content and presents it in a logical, easy-to-follow format."
+            </blockquote>
+            <footer class="testimonial-author">
+              <img src="https://i.pravatar.cc/60?img=25" alt="Maria Santos" class="testimonial-avatar" width="60" height="60">
+              <div class="testimonial-info">
+                <cite class="testimonial-name">Maria Santos</cite>
+                <span class="testimonial-role">Full Stack Developer @ Shopify</span>
+              </div>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FAQ SECTION ========== -->
+    <section id="faq" class="faq-section">
+      <div class="section-container">
+        <header class="section-header">
+          <span class="section-badge">Questions</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-description">
+            Find answers to common questions about Knowledge Hub.
+          </p>
+        </header>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary class="faq-question">
+              <span>Is Knowledge Hub really free to use?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Yes! All our curated resources, learning paths, and community features are completely free. We believe quality education should be accessible to everyone. We offer optional premium features for those who want extra support.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>How are the learning resources curated?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Our team of experienced developers reviews and selects resources based on quality, clarity, and practical value. We prioritize content that is up-to-date, beginner-friendly, and teaches real-world skills.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Do I need any prior programming experience?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Not at all! We have resources for complete beginners through to advanced developers. Our learning paths clearly indicate the skill level required, so you can start at the right place for your experience.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>How often is new content added?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>We add new tutorials, guides, and resources weekly. We also regularly review and update existing content to ensure it stays current with the latest technologies and best practices.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Can I contribute to Knowledge Hub?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Absolutely! We welcome contributions from the community. You can submit tutorial recommendations, write guest posts, or help improve existing content. Visit our contribution guidelines to get started.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section id="about" class="about-section">
+      <div class="section-container">
+        <div class="about-layout">
+          <div class="about-content">
+            <span class="section-badge">Our Mission</span>
+            <h2 class="section-title">About Knowledge Hub</h2>
+            <p class="about-text">
+              Knowledge Hub was created with a simple mission: to make quality education accessible to everyone. 
+              We believe that learning should be organized, structured, and easy to navigate.
+            </p>
+            <p class="about-text">
+              Our platform curates the best educational resources from across the web, organizing them into 
+              clear learning paths. Whether you're a complete beginner or an experienced developer looking 
+              to expand your skills, you'll find resources tailored to your level.
+            </p>
+            <p class="about-text">
+              We focus on practical, hands-on learning that prepares you for real-world challenges. 
+              Every resource is reviewed for quality, relevance, and clarity.
+            </p>
+          </div>
+
+          <div class="about-features">
+            <h3 class="features-title">Why Choose Us?</h3>
+            <ul class="features-list">
+              <li class="feature-item">
+                <span class="feature-icon" aria-hidden="true">✓</span>
+                <span>Curated, high-quality resources</span>
+              </li>
+              <li class="feature-item">
+                <span class="feature-icon" aria-hidden="true">✓</span>
+                <span>Structured learning paths</span>
+              </li>
+              <li class="feature-item">
+                <span class="feature-icon" aria-hidden="true">✓</span>
+                <span>Beginner to advanced content</span>
+              </li>
+              <li class="feature-item">
+                <span class="feature-icon" aria-hidden="true">✓</span>
+                <span>Regularly updated materials</span>
+              </li>
+              <li class="feature-item">
+                <span class="feature-icon" aria-hidden="true">✓</span>
+                <span>Community-driven recommendations</span>
+              </li>
+              <li class="feature-item">
+                <span class="feature-icon" aria-hidden="true">✓</span>
+                <span>100% free to access</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section id="contact" class="contact-section">
+      <div class="section-container">
+        <div class="contact-layout">
+          <div class="contact-info">
+            <span class="section-badge">Get In Touch</span>
+            <h2 class="section-title">Contact Us</h2>
+            <p class="contact-description">
+              Have a question, suggestion, or just want to say hello? We'd love to hear from you!
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-method">
+                <span class="contact-icon" aria-hidden="true">📧</span>
+                <div>
+                  <h3>Email Us</h3>
+                  <a href="mailto:hello@knowledgehub.com">hello@knowledgehub.com</a>
+                </div>
+              </div>
+              <div class="contact-method">
+                <span class="contact-icon" aria-hidden="true">💬</span>
+                <div>
+                  <h3>Community</h3>
+                  <a href="#">Join our Discord</a>
+                </div>
+              </div>
+              <div class="contact-method">
+                <span class="contact-icon" aria-hidden="true">🐦</span>
+                <div>
+                  <h3>Twitter</h3>
+                  <a href="#">@knowledgehub</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-wrapper">
+            <form class="contact-form" action="#" method="post">
+              <div class="form-group">
+                <label for="contact-name">Your Name <span class="required">*</span></label>
+                <input 
+                  type="text" 
+                  id="contact-name" 
+                  name="name" 
+                  required
+                  placeholder="John Doe"
+                  class="form-input"
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email">Email Address <span class="required">*</span></label>
+                <input 
+                  type="email" 
+                  id="contact-email" 
+                  name="email" 
+                  required
+                  placeholder="john@example.com"
+                  class="form-input"
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Subject</label>
+                <select id="contact-subject" name="subject" class="form-input form-select">
+                  <option value="">Select a topic...</option>
+                  <option value="general">General Inquiry</option>
+                  <option value="feedback">Feedback</option>
+                  <option value="suggestion">Resource Suggestion</option>
+                  <option value="bug">Report a Bug</option>
+                  <option value="partnership">Partnership</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message <span class="required">*</span></label>
+                <textarea 
+                  id="contact-message" 
+                  name="message" 
+                  rows="5"
+                  required
+                  placeholder="Tell us what's on your mind..."
+                  class="form-input form-textarea"
+                ></textarea>
+              </div>
+
+              <div class="form-group form-checkbox-group">
+                <input type="checkbox" id="contact-newsletter" name="newsletter" class="form-checkbox">
+                <label for="contact-newsletter">Subscribe to our newsletter for weekly updates</label>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CTA SECTION ========== -->
+    <section class="cta-section">
+      <div class="cta-container">
+        <h2 class="cta-title">Ready to Start Learning?</h2>
+        <p class="cta-description">
+          Join our community of 50,000+ learners and start your journey today.
+        </p>
+        <form class="cta-form" action="#" method="post">
+          <label for="cta-email" class="visually-hidden">Email address</label>
+          <input 
+            type="email" 
+            id="cta-email" 
+            name="email" 
+            placeholder="Enter your email" 
+            required
+            class="cta-input"
+          >
+          <button type="submit" class="btn btn-accent">Join Now — It's Free</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-grid">
+        <!-- Footer Branding -->
+        <div class="footer-brand">
+          <div class="logo">
+            <span class="logo-icon" aria-hidden="true">📚</span>
+            <span class="logo-text">Knowledge<span class="logo-accent">Hub</span></span>
+          </div>
+          <p class="footer-tagline">Empowering learners with curated educational resources.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="GitHub">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Twitter">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="YouTube">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Footer Navigation -->
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#featured-topics">Topics</a></li>
+            <li><a href="#resources">Resources</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </nav>
+
+        <!-- Footer Resources -->
+        <div class="footer-resources">
+          <h3 class="footer-heading">Resources</h3>
+          <ul class="footer-links">
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">Tutorials</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Changelog</a></li>
+            <li><a href="#">Status</a></li>
+          </ul>
+        </div>
+
+        <!-- Footer Legal -->
+        <div class="footer-legal">
+          <h3 class="footer-heading">Legal</h3>
+          <ul class="footer-links">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+            <li><a href="#">Accessibility</a></li>
+          </ul>
+        </div>
+
+        <!-- Footer Contact -->
+        <div class="footer-contact">
+          <h3 class="footer-heading">Connect</h3>
+          <ul class="footer-links">
+            <li><a href="#contact">Contact Us</a></li>
+            <li><a href="#">Support</a></li>
+            <li><a href="#">Contribute</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p class="copyright">
+          &copy; 2024 Knowledge Hub. Built with 
+          <span aria-label="love" class="heart">♥</span> 
+          using semantic HTML & modern CSS.
+        </p>
+        <p class="credits">
+          Designed for accessibility and responsive excellence.
+        </p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
