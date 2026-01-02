@@ -1,11 +1,25 @@
 # 📚 Responsive Knowledge Hub
 
-A fully responsive, feature-rich educational website built with **pure HTML5 and CSS3** — no JavaScript, no frameworks. This project demonstrates modern frontend development skills including semantic markup, mobile-first responsive design, and accessibility best practices.
+A fully responsive, feature-rich educational website. This project demonstrates modern frontend development skills including semantic markup, mobile-first responsive design, and accessibility best practices.
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![Responsive](https://img.shields.io/badge/Responsive-Design-green)
 ![Accessible](https://img.shields.io/badge/WCAG-AA-blue)
+
+
+## 🚀 Website Demo
+
+<p align="center">
+  <img src="pics/demo1.png" width="45%" />
+  <img src="pics/demo2.png" width="45%" />
+</p>
+
+<p align="center">
+  <img src="pics/demo3.png" width="45%" />
+  <img src="pics/demo4.png" width="45%" />
+</p>
+
 
 **[Live Demo →](#)** · Clone and open `index.html` to view locally
 
@@ -19,7 +33,7 @@ A fully responsive, feature-rich educational website built with **pure HTML5 and
 | **Styling** | CSS Custom Properties (60+ design tokens), Fluid typography with `clamp()`, CSS-only animations |
 | **Forms** | Search, Newsletter signup, Contact form with validation attributes, Custom select styling |
 | **Accessibility** | Semantic HTML5, Skip-to-content link, `:focus-visible` states, `prefers-reduced-motion` support |
-| **Performance** | Lazy-loaded images, No JavaScript dependencies, Optimized CSS architecture |
+| **Performance** | Lazy-loaded images, Optimized CSS architecture |
 
 ---
 
@@ -67,5 +81,3 @@ responsive-knowledge-hub/
 ```
 
 ---
-
-*Built to demonstrate HTML5/CSS3 proficiency for portfolio and educational purposes.*
